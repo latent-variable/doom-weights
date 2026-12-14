@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# `pr merge` runs this in the PR's checkout: the security gate (canon AGENTS.md).
+set -euo pipefail
+bash scripts/audit-deps.sh
+bash scripts/audit-code.sh
